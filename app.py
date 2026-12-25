@@ -25,7 +25,5 @@ def user(name):
 def student(name,course):
     return f"Hello  {name} {course}"
 
-
-
 if __name__ =="__main__":
     app.run(debug=True)
